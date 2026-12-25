@@ -1,5 +1,7 @@
 # Shubham Chaurasia | AI & Data Science Portfolio
 
+**[View live portfolio](https://shubham-ai-portfolio.orangehamster8.chatgpt.site)**
+
 A modern, responsive React + Vite portfolio showcasing applied AI, AI-assisted development and full-stack projects.
 
 **MCA in AI & Data Science** · Graphic Era Hill University (2025–2027)  
