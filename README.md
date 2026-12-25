@@ -10,12 +10,12 @@ A modern, responsive React + Vite portfolio showcasing applied AI, AI-assisted d
 
 ## Selected projects
 
-| Project | Focus | Repository |
-| --- | --- | --- |
-| SignBridge ISL | Offline Android isolated-sign recognition, MediaPipe, DTW | [Source & demo](https://github.com/XQFKING/SignBridge-ISL) |
-| ArchSense AI | Graph-based architecture review, resilience and capacity simulation | [Source & demo](https://github.com/XQFKING/ArchSense-AI) |
-| MedFlow AI | Role-based hospital operations, SQLite, synthetic no-show model | [Source & demo](https://github.com/XQFKING/MedFlow-AI) |
-| Odyssey AI | Worldwide destination search, route planning, budget modelling | [Source & demo](https://github.com/XQFKING/Odyssey-AI) |
+| Project | Focus | Repository | Live demo |
+| --- | --- | --- | --- |
+| SignBridge ISL | Offline Android isolated-sign recognition, MediaPipe, DTW | [Source & demo](https://github.com/XQFKING/SignBridge-ISL) | [Interactive web lab](https://signbridge-isl-live-lab.orangehamster8.chatgpt.site) |
+| ArchSense AI | Graph-based architecture review, resilience and capacity simulation | [Source & demo](https://github.com/XQFKING/ArchSense-AI) | [Live guest demo](https://archsense-ai-advanced.orangehamster8.chatgpt.site) |
+| MedFlow AI | Role-based hospital operations, SQLite, synthetic no-show model | [Source & demo](https://github.com/XQFKING/MedFlow-AI) | [Synthetic-data demo](https://medflow-ai-public-demo.orangehamster8.chatgpt.site) |
+| Odyssey AI | Worldwide destination search, route planning, budget modelling | [Source & demo](https://github.com/XQFKING/Odyssey-AI) | [Live planner](https://odyssey-ai-travel-studio.orangehamster8.chatgpt.site) |
 
 Each case study explains the problem, approach, demonstrated evidence and limitations. Projects are educational prototypes; simulated outputs and mocked integrations are distinguished from real validation.
 
